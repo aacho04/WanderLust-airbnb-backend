@@ -1,0 +1,54 @@
+<% layout('layouts/boilerplate.ejs') -%>
+<br>
+<div class="row">
+    <div class="col-8 offset-2">
+        <h3>Creating a New Listing</h3>
+
+    
+
+    <form action="/listing" method="post" novalidate class="needs-validation">
+        <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input type="text" name="listing[title]" 
+            placeholder="Enter Title" id="title" 
+            required
+            class="form-control">
+        
+        <div class="valid-feedback">Title looks good</div>
+        <div class="invalid-feedback">Please enter valid title</div>
+        </div>
+        <div class="mb-3">
+             <label for="description", class="form-label">Description</label>
+            <textarea type="text" ,required,name="listing[description]" placeholder="Enter description" id="description" class="form-control" required></textarea>
+            <div class="invalid-feedback">Enter short description</div>
+        </div>
+        
+        <div class="mb-3">
+            <label for="image" class="form-label">Image Link</label>
+            <input type="text" required name="listing[image]" placeholder="Enter image Url/Link" id="image" class="form-control">
+        </div>
+        
+        <div class="row">
+            <div class="mb-3 col-md-4">
+            <label for="price" class="form-label" >Price</label>
+            <input type="number" name="listing[price]" required placeholder="12,000" id="price" class="form-control">
+            <div class="invalid-feedback">enter valid price</div>
+        </div>
+        <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Country</label>
+            <input type="text" name="listing[country]" placeholder="India" required id="country" class="form-control">
+        </div>
+
+        </div>
+        
+          <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input type="text" name="listing[location]" required placeholder="Ajmer,Rajasthan" id="location" class="form-control">
+        </div>
+        <br>
+        <button class="btn btn-dark add-btn">Add</button>
+        <br><br>
+    </form>
+    </div>
+
+</div>
